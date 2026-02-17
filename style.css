@@ -1,0 +1,102 @@
+.student-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 20px 5%;
+}
+
+.portal-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(6, 78, 59, 0.1);
+  text-align: center;
+  border: 1px solid #e5e7eb;
+}
+
+.search-box {
+  margin: 25px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid var(--primary-green);
+  border-radius: 8px;
+  outline: none;
+}
+
+.result-area {
+  margin-top: 20px;
+  text-align: left;
+  border-top: 1px dashed var(--accent-gold);
+  padding-top: 15px;
+}
+
+.gold-text {
+  color: var(--accent-gold);
+  font-weight: bold;
+}
+
+.success-box {
+  background: #f0fdf4;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #bbf7d0;
+}
+/* Optimized Photo Container */
+.leader-card {
+  background: white;
+  text-align: center;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+
+.leader-card:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-10px);
+}
+
+/* This is the magic part for the photo */
+.img-container {
+  width: 100px; /* Fixed width */
+  height: 100px; /* Fixed height to make a perfect square */
+  margin: 30px auto 10px; /* Centers the image */
+  border-radius: 50%; /* Makes it a circle */
+  border: 4px solid var(--accent-gold);
+  overflow: hidden; /* Clips the image into the circle */
+  background: #f0f0f0;
+}
+
+.leader-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Prevents stretching - crops to fit center */
+  object-position: top; /* Ensures the head isn't cut off */
+}
+
+.leader-info {
+  padding: 20px;
+}
+
+/* Attendance Progress Circle */
+.circular-progress {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: conic-gradient(var(--primary-green) 306deg, #ededed 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.progress-value {
+  font-weight: 700;
+  color: var(--primary-green);
+}
